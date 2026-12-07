@@ -5,7 +5,7 @@ ARG TALOSCTL_VERSION=v1.14.7
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION=v1.37.3
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=v4.3.2
+ARG HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases depName=siderolabs/omni
 ARG OMNICTL_VERSION=v1.14.2
 # renovate: datasource=github-releases depName=derailed/k9s
