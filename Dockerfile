@@ -1,7 +1,7 @@
 FROM alpine:3.25
 
 # renovate: datasource=github-releases depName=siderolabs/talos
-ARG TALOSCTL_VERSION=v1.14.7
+ARG TALOSCTL_VERSION=v1.14.8
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION=v1.37.4
 # renovate: datasource=github-releases depName=helm/helm
