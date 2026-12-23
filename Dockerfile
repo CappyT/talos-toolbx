@@ -7,7 +7,7 @@ ARG KUBECTL_VERSION=v1.38.0
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases depName=siderolabs/omni
-ARG OMNICTL_VERSION=v1.15.1
+ARG OMNICTL_VERSION=v1.15.2
 # renovate: datasource=github-releases depName=derailed/k9s
 ARG K9S_VERSION=v0.60.0
 # renovate: datasource=github-releases depName=ahmetb/kubectx
